@@ -16,12 +16,12 @@
         }
     ],
     "content": {
-        "Introduction": "Ooh!... Ja ho veig a la teva cara. T'encantarà estar aquí a Vila Pelicà.#$b#Si algun vespre d'aquests t'avorreixes, vine a la taverna. Jo treballo allà!",
-        "AcceptBirthdayGift_Positive": "Oh, has recordat del meu aniversari! Gràcies, @! És molt amable de part teva.$h",
-        "AcceptBirthdayGift_Negative": "Oh, has recordat del meu aniversari! Gràcies, @! És molt amable de par--.$h#$b#...*ensuma*...*ensuma*... quina pudor es aquesta?$s#$b#... Què és això...?$s",
-        "FlowerDance_Accept": "Sí, m'encantaria ballar amb tu, @!$h#$e#Estic tan emocionada... Això serà molt divertit!",
+        "Introduction": "Ooh!... Ja t'ho veig a la cara. T'encantarà estar aquí, a Vila Pelicà.#$b#Si algun vespre d'aquests t'avorreixes, vine a la taverna. Jo treballo allà!",
+        "AcceptBirthdayGift_Positive": "Oh, has recordat el meu aniversari! Gràcies, @! És molt amable de part teva.$h",
+        "AcceptBirthdayGift_Negative": "Oh, has recordat el meu aniversari! Gràcies, @! És molt amable de par--.$h#$b#...*ensuma*...*ensuma*... quina pudor és aquesta?$s#$b#... Què és això...?$s",
+        "FlowerDance_Accept": "Sí, m'encantaria ballar amb tu, @!$h#$e#Que emocionada que estic... Això serà molt divertit!",
         "AcceptGift_(O)StardropTea": "Ostres, gràcies! He sentit que si et beus això abans d'anar a dormir tindràs somnis vívids.",
-        "AcceptGift_(TR)ParrotEgg": "Ai, bé, continua calent... Pobra coseta, on és la teva mare? *Xiuxiueig* ... Jo seré la teva mare, no t'amoïnis... Pobre bebè.$s#$b#M'alegra que m'hagis donat això, @. M'hi faré càrrec.",
+        "AcceptGift_(TR)ParrotEgg": "Ai, bé, encara és calent... Pobra coseta, on és la teva mare? *Xiuxiueig* ... Jo seré la teva mare, no t'amoïnis... Pobre bebè.$s#$b#M'alegra que m'hagis donat això, @. Me'n faré càrrec.",
         "AcceptGift_(O)68": "$c 0.5#Oh, vaja... Gràcies! Aquest color plasma perfectament el meu estat d'ànim d'avui.$h#La càlida i relaxant energia d'aquesta pedra ens ajuda a reconduir els nostres pensaments... Realment és just el que necessito avui. Gràcies!",
         "AcceptGift_(O)70": "$c 0.5#Es curioso, ¡soñé que me darías un trozo de jade hoy!$h#Ooh, ¡es jade! Se supone que esto atrae la riqueza... ¿Y quién no podría apañarse con unas monedas extra en el bolsillo?$h",
         "AcceptGift_(O)66": "$c 0.5#Oh, és preciós, @! Espero que no t'hagis posat en perill per aconseguir-ho.$h#Ah, una amatista! Això em protegirà en les eternes nits que treballo a la taverna.",
